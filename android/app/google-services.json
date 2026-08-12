@@ -1,0 +1,80 @@
+{
+  "project_info": {
+    "project_number": "798314112319",
+    "firebase_url": "https://spicekart-2ea8a-default-rtdb.firebaseio.com",
+    "project_id": "spicekart-2ea8a",
+    "storage_bucket": "spicekart-2ea8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798314112319:android:05aba616a4d044b542df8a",
+        "android_client_info": {
+          "package_name": "com.spicekart.australia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "798314112319-6vv7i97n3942vaa40v71dn2acbns19u3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.spicekart.australia",
+            "certificate_hash": "04efa0df70166d98fab07879ee81031ade20830f"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNGv_XyvOtI9Wu4TEX8mmeYC2_nrYQOIw"
+        },
+        {
+          "current_key": "AIzaSyDkEyHZ2c7I8z-lH8_H-poZ8EYIGRbfvG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "798314112319-h3ehsj2qcph7roi3hob8jdam38pd05s3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.spicekartaustralia.rider"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798314112319:android:158ceefdbc1498b142df8a",
+        "android_client_info": {
+          "package_name": "com.spicekartaustralia.rider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNGv_XyvOtI9Wu4TEX8mmeYC2_nrYQOIw"
+        },
+        {
+          "current_key": "AIzaSyDkEyHZ2c7I8z-lH8_H-poZ8EYIGRbfvG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "798314112319-h3ehsj2qcph7roi3hob8jdam38pd05s3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.spicekartaustralia.rider"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
